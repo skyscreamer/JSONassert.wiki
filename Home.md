@@ -3,7 +3,7 @@ JSONassert
 
 Current version is **1.2.1**.
 
-To add JSONassert to your project [download the JAR](https://github.com/skyscreamer/JSONassert/downloads) or add the following dependency to your pom.xml:
+To add JSONassert to your project [download the JAR](https://github.com/skyscreamer/JSONassert/tags) or add the following dependency to your pom.xml:
 
     <dependency>
         <groupId>org.skyscreamer</groupId>
