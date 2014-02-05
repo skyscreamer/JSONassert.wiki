@@ -8,7 +8,7 @@ To add JSONassert to your project [download the latest release](https://github.c
     <dependency>
         <groupId>org.skyscreamer</groupId>
         <artifactId>jsonassert</artifactId>
-        <version>1.2.2</version>
+        <version>1.2.3</version>
     </dependency>
 
 Here are the [JavaDocs](http://skyscreamer.org/JSONassert/javadoc/).
